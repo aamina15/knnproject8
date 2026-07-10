@@ -228,7 +228,7 @@ st.subheader("📊 Correlation Heatmap")
 
 corr = df.corr(numeric_only=True)
 
-fig1, ax1 = plt.subplots(figsize=(6,4))
+fig1, ax1 = plt.subplots(figsize=(4.5,3))
 
 sns.heatmap(
     corr,
@@ -252,7 +252,7 @@ pred = knn.predict(X_test)
 
 cm = confusion_matrix(y_test, pred)
 
-fig2, ax2 = plt.subplots(figsize=(5,4))
+fig2, ax2 = plt.subplots(figsize=(4,3))
 
 sns.heatmap(
     cm,
@@ -277,7 +277,7 @@ st.divider()
 
 st.subheader("🌸 Species Distribution")
 
-fig3, ax3 = plt.subplots(figsize=(5,4))
+fig3, ax3 = plt.subplots(figsize=(4,3))
 
 counts = df["Species"].value_counts().sort_index()
 
