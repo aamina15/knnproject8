@@ -195,17 +195,15 @@ with col2:
 
 if st.button("🔍 Predict Species"):
 
-   sample = pd.DataFrame(
-    [[
-        sepal_length,
-        sepal_width,
-        petal_length,
-        petal_width
-    ]],
-    columns=X.columns
-)
-
-prediction = knn.predict(sample)[0]
+    sample = pd.DataFrame(
+        [[
+            sepal_length,
+            sepal_width,
+            petal_length,
+            petal_width
+        ]],
+        columns=X.columns
+    )
 
     prediction = knn.predict(sample)[0]
 
